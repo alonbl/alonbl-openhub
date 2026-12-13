@@ -59,12 +59,12 @@ Ceph Kernel Client
 Chromium OS
           Description:   Chromium OS is an open-source project that aims to build an operating system that provides a fast, simple, and more secure computing experience for people who spend most of their time on the web.
           Commits:       -1
-Crypto++
-          Description:   None
+CircuitPython
+          Description:   CircuitPython - a Python implementation for teaching coding with microcontrollers
           Commits:       2
 Debian
           Description:   Debian is a free operating system (OS) for your computer. An operating system is the set of basic programs and utilities that make your computer run. Debian uses the Linux and kFreeBSD kernels (the core of operating systems), but most of the basic OS tools come from the GNU project; hence the names GNU/Linux and GNU/kFreeBSD.
-          Commits:       26
+          Commits:       1
 Device Mapper
           Description:   The userspace portion of device mapper, a generic framework to map one block device into another with sector granularity. Device mapper forms the foundation of LVM2 and EVMS, software RAIDs, dm-crypt disk encryption, and offers additional features such as file-system snapshots.
           Commits:       32
@@ -146,9 +146,6 @@ GnuPG
 GnuTLS
           Description:   GnuTLS is a secure communications library implementing the SSL and TLS protocols and technologies around them. It provides a simple C language application programming interface (API) to access the secure communications protocols as well as APIs to parse and write X.509, PKCS #12, OpenPGP and other required structures. It is aimed to be portable and efficient with focus on security and interoperability.
           Commits:       55
-ICU for C/C++/Java
-          Description:   International Component for C/C++ and Java
-          Commits:       2
 IGEP Android ICS
           Description:   Rowboat based implementation of Android ICS for IGEP Berlin/Paris with IGEP COM MODULE.
           Commits:       -1
@@ -250,9 +247,6 @@ MinGW-w64
 NTFS-3G
           Description:   The NTFS-3G driver is an open source, freely available read/write NTFS driver for Linux, FreeBSD, OS X, and NetBSD. It provides safe and fast handling of the Windows XP, Windows Server 2003, Windows 2000 and Windows Vista file systems. Most POSIX file system operations are supported, with the exception of full file ownership and access right support.
           Commits:       -1
-Nemo Mobile
-          Description:   Nemo Mobile is a Linux distribution for mobile devices. Nemo uses Mer as core and the UX is based on MeeGo Handset UX. The Nemo Mobile project continues the work started in the MeeGo Community Edition to create open community driven OS and apps. Currently initial Nemo port exists for Nokia N900 and N950 devices. Work is on-going to support Nokia N9. There is also some support for x86 based tablets/netbooks like ExoPC.
-          Commits:       32
 Nemomobile kernel-adaptation-n950-n9
           Description:   Kernel adaptation git tree for N950 and N9 hardware adaptations for nemomobile
           Commits:       32
@@ -262,6 +256,9 @@ Nexus-grouper
 Nitrokey
           Description:   Nitrokey is an open source USB key to enable secure encryption and signing of data. The secret keys are always stored inside the Nitrokey which protects against malware (such as computer viruses) and attackers. A user-chosen PIN and a tamper-proof smart card protect the Nitrokey in case of loss and theft. The hardware and software of Nitrokey are available as open source, free software and open hardware which enables independent parties to verify the security of the device. Nitrokey is supported on Microsoft Windows, Linux, and Mac OS X.
           Commits:       -1
+NumPad
+          Description:   A macOS menu-bar utility that turns the built-in trackpad into a numeric keypad
+          Commits:       3
 Oniro Project
           Description:   Oniro is an Eclipse Foundation project focused on the development of a distributed open source operating system for consumer devices, regardless of the brand, model, make. 
 Oniro is a transparent, vendor-neutral, OpenHarmony compatible alternative to established IoT and edge operating systems.
@@ -304,11 +301,6 @@ OpenSC (fork)
 OpenSC-build
           Description:   None
           Commits:       108
-OpenSSL
-          Description:   OpenSSL is a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
-
-OpenSSL is licensed under an Apache-style license, which basically means that you are free to get and use it for commercial and non-commercial purposes subject to some simple license conditions.
-          Commits:       3
 OpenStack
           Description:   Open source, open standards cloud. 
 
@@ -361,7 +353,7 @@ RESTEasy
           Description:   RESTEasy is a JBoss project that provides various frameworks to help you build RESTful Web Services and RESTful Java applications. It is a fully certified and portable implementation of the JAX-RS specification. JAX-RS is a new JCP specification that provides a Java API for RESTful Web Services over the HTTP protocol.
 
 RESTEasy can run in any Servlet container, but tighter integration with the JBoss Application Server is also available to make the user experience nicer in that environment. While JAX-RS is only a server-side specification, RESTEasy has innovated to bring JAX-RS to the client through the RESTEasy JAX-RS Client Framework. This client-side framework allows you to map outgoing HTTP requests to remote servers using JAX-RS annotations and interface proxies.
-          Commits:       1
+          Commits:       -1
 Replicant
           Description:   Replicant is a distribution of Android that is 100% free software. Replicant intents to replace proprietary hardware drivers required on some phones with free software / open source drivers.
           Commits:       -1
@@ -370,7 +362,7 @@ S.A.R.A. LSM
           Commits:       32
 SGH-Krait
           Description:   Samsung Krait Kernels
-          Commits:       32
+          Commits:       -1
 Smack LSM
           Description:   Smack is the the Simplified Mandatory Access Control Kernel. Smack is a kernel based implementation of mandatory access control that includes simplicity in its primary design goals.
           Commits:       -1
@@ -389,6 +381,10 @@ Spring Boot
 TIPC: Cluster Communication Protocol
           Description:   The Transparent Inter Process Communication protocol allows applications in a clustered computer environment to communicate quickly and reliably with other applications, regardless of their location within the cluster. (Details at http://tipc.sf.net.)
           Commits:       1
+The libpcap project
+          Description:   libpcap is a system-independent interface for user-level packet capture.  libpcap provides a portable framework for low-level network monitoring.  Applications include
+network statistics collection, security monitoring, network debugging, etc.
+          Commits:       5
 VDSM
           Description:   The Vdsm service exposes an API for managing virtualization hosts running the KVM hypervisor technology. Vdsm manages and monitors the host's storage, memory and networks as well as virtual machine creation, other host administration tasks, statistics gathering, and log collection.
           Commits:       42
@@ -417,7 +413,7 @@ Exclusive Canonical XML (was included in LibXML2)
           Commits:       7
 Xca
           Description:   This application is intended for creating and managing X.509 certificates, certificate requests, RSA, DSA and EC private keys and CRLs. Everything that is needed for a CA is implemented. All CAs can sign sub-CAs recursively. These certificate chains are shown clearly. For an easy company-wide use there are customiseable templates that can be used for certificate or request generation. All crypto data is stored in a and endian-agnostic file format portable across operating systems.
-          Commits:       6
+          Commits:       3
 Yocto Project
           Description:   The Yocto Project™ is an open source collaboration project that provides templates, tools and methods to help you create custom Linux-based systems for embedded products regardless of the hardware architecture.
           Commits:       1
@@ -441,7 +437,7 @@ android-buglabs-kernel
           Commits:       32
 android-tegra-nv-2.6.39-rel-14r7
           Description:   None
-          Commits:       32
+          Commits:       -1
 android-tegra-nv-3.1.10-rel-15r7
           Description:   None
           Commits:       32
@@ -526,7 +522,7 @@ boot-digest
           Commits:       5
 bricked-mako
           Description:   Bricked Kernel for the Nexus 4
-          Commits:       32
+          Commits:       -1
 candied-kernel
           Description:   This kernel is created by using the official cyanogen kernel for LGE msm7x27(T) as base. Since I started there are lots of modifications implemented (e.g. kernel source updated to 2.6.35.14, backported drivers from later kernel sources). Take a look at the changelog for a detailed list of all changes.
           Commits:       32
@@ -563,9 +559,6 @@ engine_pkcs11
 esp-idf
           Description:   Espressif IoT Development Framework. Official development framework for ESP32.
           Commits:       4
-firehol
-          Description:   None
-          Commits:       2
 funtoo's openrc
           Description:   Funtoo branch of Roy Marples' OpenRC
           Commits:       1
@@ -577,13 +570,13 @@ genkernel-utils
           Commits:       5
 gentoo openrc
           Description:   The OpenRC init system
-          Commits:       1
+          Commits:       -1
 gerrit-action
           Description:   None
           Commits:       7
 gerrit-checks-mock
           Description:   None
-          Commits:       17
+          Commits:       18
 gerrit-code-review-plugin
           Description:   Gerrit SCM plugin for Jenkins CI
           Commits:       17
@@ -592,7 +585,7 @@ gerrit-utils
           Commits:       2
 gerrit_checks_mock_fetch_endpoint
           Description:   None
-          Commits:       14
+          Commits:       17
 git-portage
           Description:   None
           Commits:       1485
@@ -710,9 +703,6 @@ libnfs
 libp11
           Description:   None
           Commits:       37
-libpcap
-          Description:   The Packet Capture library provides a high level interface to packet capture systems. All packets on the network, even those destined for other hosts, are accessible through this mechanism.
-          Commits:       5
 libscrypt
           Description:   A shared library that implements scrypt() functionality - a replacement for bcrypt()
           Commits:       2
@@ -928,7 +918,7 @@ p11-kit
           Description:   Provides a way to load and enumerate PKCS#11 modules. Provides a standard configuration setup for installing PKCS#11 modules in such a way that they're discoverable.
 
 Also solves problems with coordinating the use of PKCS#11 by different components or libraries living in the same process.
-          Commits:       2
+          Commits:       -1
 packstack
           Description:   Install utility which uses Puppet modules to deploy OpenStack
           Commits:       1
@@ -965,6 +955,9 @@ raspberrypi-linux
 roach2_linux
           Description:   Latest PowerPC 3.4 rc3 Kernel
           Commits:       32
+safari-redirect
+          Description:   None
+          Commits:       3
 samsung-kernel-herring
           Description:   USB Host mode for Nexus S
           Commits:       32
@@ -1001,6 +994,9 @@ teslamotors/linux
 ti-omap-encore-kernel3
           Description:   None
           Commits:       32
+tiny-switcher
+          Description:   None
+          Commits:       11
 tpm-emulator
           Description:   The famous tpm-emulator by Mario Strasser, previously hosted on BerliOs
           Commits:       7
