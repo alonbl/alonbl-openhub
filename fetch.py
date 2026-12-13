@@ -4,6 +4,7 @@ import collections
 import configparser
 import json
 import pathlib
+import subprocess
 import urllib.request
 import xml.etree.ElementTree
 
@@ -57,8 +58,30 @@ def curl(url: str) -> bytes:
         return response.read()
 
 
+def curl_with_cli(url: str) -> bytes:
+    print(f"Fetching {url}...")
+    result = subprocess.run(
+        [
+            "curl",
+            "--http2",
+            "--fail",
+            "--silent",
+            "--show-error",
+            "--location",
+            "--header",
+            "accept: */*",
+            "--header",
+            "user-agent: custom",
+            url,
+        ],
+        check=True,
+        capture_output=True,
+    )
+    return result.stdout
+
+
 def curlxml(url: str) -> str:
-    return etree_to_dict(xml.etree.ElementTree.fromstring(curl(url)))
+    return etree_to_dict(xml.etree.ElementTree.fromstring(curl_with_cli(url)))
 
 
 def main() -> None:
